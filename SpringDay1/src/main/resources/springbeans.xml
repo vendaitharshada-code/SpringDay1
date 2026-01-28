@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE beans PUBLIC "-//SPRING//DTD BEAN 2.0//EN"
+        "http://www.springframework.org/dtd/spring-beans-2.0.dtd">
+
+<beans>
+
+<bean id="emp" class="com.entity.Employee"> 
+<!-- - 
+<property name="empId" value="141"></property>
+<property name="name" value="Aarti"></property>
+<property name="city" value="Pune"></property>
+
+-->
+<constructor-arg index="0" value="254"></constructor-arg>
+<constructor-arg index="1" value="Riya"></constructor-arg>
+<constructor-arg index="2" value="Mumbai"></constructor-arg>
+
+
+
+
+
+</bean>
+
+</beans>
